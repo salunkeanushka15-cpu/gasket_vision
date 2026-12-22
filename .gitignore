@@ -5,3 +5,7 @@ data/
 reports/
 tools/
 # models/ intentionally omitted so the trained model is published
+.env
+.env.*
+!.env.example
+.DS_Store
